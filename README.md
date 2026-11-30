@@ -1,4 +1,2 @@
 # aaron-0002.github.io
-For College project
-
-Quick Little test link
+For Website Dev Final Project
