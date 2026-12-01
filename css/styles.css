@@ -13,11 +13,16 @@ body, header, nav, main, footer, h1, ul {
 }
 
 body {
-    background-color: #00008B;
+    background-color: #895eff;
+}
+
+img {
+    max-width: 100%;
+    display: block;
 }
 
 nav {
-    background-color: #6060fc;
+    background-color: #8585ff;
 }
 
 nav ul {
@@ -35,7 +40,7 @@ nav li {
 
 nav li a {
     display: block;
-    color: #6060fc;
+    color: #f6eee4;
     padding-top: 0.5em 2em;
 }
 
