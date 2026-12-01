@@ -25,25 +25,6 @@ nav {
     background-color: #8585ff;
 }
 
-nav ul {
-    list-style-type: none;
-    margin: 0;
-    text-align: center;
-}
-
-nav li {
-    display: block;
-    font-size: 1.3em;
-    font-weight: bold;
-    border-top: 0.5px solid #7f7ff7;
-}
-
-nav li a {
-    display: block;
-    color: #f6eee4;
-    padding-top: 0.5em 2em;
-}
-
 main {
     padding: 20px;
 }
@@ -55,3 +36,31 @@ main p {
 main ul {
     list-style-type: square;
 }
+
+/* Sidebar Styles */
+.sidebar {
+    height: 100vh;
+    width: 220px;
+    position: fixed;
+    top: 0;
+    left: 0;    
+    background-color: #8585ff;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    margin: 0;
+    text-align: center;
+}
+
+.sidebar li a{ 
+    display: block;
+    color: #f6eee4;
+    padding-top: 0.5em 2em;
+}
+
+.main-info {
+    margin-left: 220px;
+    padding: 20px;
+}
+
