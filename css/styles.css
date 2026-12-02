@@ -60,8 +60,19 @@ main ul {
 .main-info {
     margin-left: 120px;
     padding: 20px;
-    font-family: "Belgrano"; /* Checking to see if this font is working correctly */
+    font-family: "Belgrano";
 }
+
+.container {
+    display: flow-root;
+}
+
+.wrap {
+    float: right;
+    margin-left: 120px;
+    max-width: 100%;
+}
+
 /* Tablet View */
 @media screen and (max-width: 620px) {
 
@@ -83,41 +94,36 @@ main ul {
         margin-left: 150px;
         padding: 20px;
     }
+
+    .wrap {
+        margin-left: 150px;
+    }
 }
 
 /* Desktop View */
 @media screen and (min-width: 1000px) {
-    main {
-        padding: 20px;
-    }
 
     main p {
         font-size: 1.5em;
-    }
-
-    main ul {
-        list-style-type: square;
     }
 
 /* Sidebar Styles */
     .sidebar {
         height: 100vh;
         width: 180px;
-        position: fixed;
-        top: 0;
-        left: 0;    
-        background-color: #8585ff;
     }
 
     .sidebar li a { 
-        display: block;
-        color: #f6eee4;
         padding-top: 0.5em 2em;
     }
 
     .main-info {
         margin-left: 180px;
         padding: 20px;
+    }
+
+    .wrap {
+        margin-left: 180px;
     }
 }
 
