@@ -68,13 +68,13 @@ main ul {
 }
 
 .wrap {
-    float: right;
-    margin-left: 120px;
+    float: left;
+    margin-right: 120px;
     max-width: 100%;
 }
 
 /* Tablet View */
-@media screen and (max-width: 620px) {
+@media screen and (min-width: 620px) {
 
     main p {
         font-size: 1.3em;
