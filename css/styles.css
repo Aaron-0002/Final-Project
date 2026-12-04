@@ -170,6 +170,11 @@ figcaption {
         margin-right: auto;
         margin-left: auto;
     }
+
+    th, td {
+        border: 2px solid #8585ff;
+        padding: 6px;
+    }
 }
 
 
