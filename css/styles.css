@@ -76,8 +76,22 @@ figcaption {
     border-top: 4px solid #8585ff;
 }
 
+.mobile {
+    display: block;
+}
+.desktop {
+    display: none;
+}
+
 /* Tablet View */
 @media screen and (min-width: 620px) {
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: block;
+    }
 
     main p {
         font-size: 1.3em;
@@ -111,6 +125,14 @@ figcaption {
 /* Desktop View */
 @media screen and (min-width: 1000px) {
 
+    .desktop {
+        display: block;
+    }
+
+    .mobile {
+        display: none;
+    }
+
     main p {
         font-size: 1.5em;
     }
@@ -138,6 +160,15 @@ figcaption {
         display: grid;
         grid-template-columns: auto auto auto;
         grid-gap: 20px;
+    }
+
+    table {
+        border: 2px solid #8585ff;
+        border-collapse: collapse;
+        margin-top: 0;
+        margin-bottom: 0;
+        margin-right: auto;
+        margin-left: auto;
     }
 }
 
