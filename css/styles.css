@@ -88,10 +88,6 @@ figcaption {
         height: 100vh;
         width: 150px;
     }
-    /* Purely for testing purposes REMOVE AFTER TESTING */
-    body {
-    background-color: #ffffff;
-    }
     .sidebar li a{
         padding-top: 0.5em 2em;
     }
@@ -117,10 +113,6 @@ figcaption {
 
     main p {
         font-size: 1.5em;
-    }
-    /* Purely for testing purposes REMOVE AFTER TESTING */
-    body {
-    background-color: #000000;
     }
 
 /* Sidebar Styles */
