@@ -175,6 +175,11 @@ figcaption {
         border: 2px solid #8585ff;
         padding: 6px;
     }
+    /* Trying to get images to display across the page. */
+    .wrap {
+        margin-left: 180px;
+        width: 100vw;
+    }
 }
 
 
