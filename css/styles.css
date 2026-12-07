@@ -12,6 +12,8 @@ body, header, nav, main, footer, h1, ul {
     border: 0;
 }
 
+/* All of the following are for mobile viewports */
+
 body {
     background-color: #895eff;
 }
@@ -25,6 +27,7 @@ nav {
     background-color: #8585ff;
 }
 
+/* Main Content Styles */
 main {
     padding: 20px;
 }
@@ -35,6 +38,12 @@ main p {
 
 main ul {
     list-style-type: square;
+}
+
+.main-info {
+    margin-left: 120px;
+    padding: 20px;
+    font-family: "Belgrano";
 }
 
 /* Sidebar Styles */
@@ -57,12 +66,7 @@ main ul {
     padding-top: 0.5em 2em;
 }
 
-.main-info {
-    margin-left: 120px;
-    padding: 20px;
-    font-family: "Belgrano";
-}
-
+/* Figure Styles */
 figure {
     margin-left: 120px;
     border: 4px solid #8585ff;
@@ -76,6 +80,7 @@ figcaption {
     border-top: 4px solid #8585ff;
 }
 
+/* Mobile View and block dekstop display*/
 .mobile {
     display: block;
 }
@@ -151,10 +156,6 @@ figcaption {
         margin-left: 180px;
         padding: 20px;
     }
-
-    .wrap {
-        margin-left: 180px;
-    }
     
     .grid {
         display: grid;
@@ -177,9 +178,9 @@ figcaption {
     }
     /* Trying to get images to display across the page. */
     .wrap {
-        margin-left: 180px;
-        width: 100vw;
-        object-fit: cover;
+        margin-left: auto;
+        margin-right: auto;
+        width: 70vw;
     }
 }
 
