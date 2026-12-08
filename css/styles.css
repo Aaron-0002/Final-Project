@@ -60,6 +60,10 @@ main ul {
     list-style-type: none;
 }
 
+.sidebar li {
+    font-size: 1.2em;
+}
+
 .sidebar li a{ 
     display: block;
     color: #f6eee4;
@@ -149,7 +153,11 @@ figcaption {
     }
 
     .sidebar li a { 
-        padding-top: 0.5em 2em;
+        padding-top: 1em 2em;
+    }
+
+    .sidebar li {
+        font-size: 1.5em;
     }
 
     .main-info {
@@ -180,7 +188,7 @@ figcaption {
     .wrap {
         margin-left: auto;
         margin-right: auto;
-        width: 50vw;
+        width: 1080px;
     }
 }
 
