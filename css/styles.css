@@ -66,8 +66,9 @@ main ul {
 
 .sidebar li a{ 
     display: block;
-    color: #f6eee4;
+    color: #70009c;
     padding-top: 0.5em 2em;
+    font-weight: bold;
 }
 
 /* Figure Styles */
@@ -188,7 +189,7 @@ figcaption {
     .wrap {
         margin-left: auto;
         margin-right: auto;
-        width: 1080px;
+        width: 1400px;
     }
 }
 
