@@ -13,7 +13,6 @@ body, header, nav, main, footer, h1, ul {
 }
 
 /* All of the following are for mobile viewports */
-
 body {
     background-color: #895eff;
 }
@@ -186,8 +185,8 @@ th, td {
         grid-template-columns: auto auto auto;
         grid-gap: 20px;
     }
-
-
+    
+/* Changing logo dimensions for larger screens */
     .wrap {
         margin-left: auto;
         margin-right: auto;
@@ -227,15 +226,15 @@ th, td {
         margin-left: 180px;
         padding: 20px;
     }
-    
+
+/* Grid Styles */
     .grid {
         display: grid;
         grid-template-columns: auto auto auto;
         grid-gap: 20px;
     }
 
-
-
+/* Changing logo dimensions for larger screens */
     .wrap {
         margin-left: auto;
         margin-right: auto;
